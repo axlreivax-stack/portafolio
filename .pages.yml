@@ -1,0 +1,21 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: index
+    label: Index (Página Principal)
+    type: file
+    path: index.html
+  - name: journal
+    label: Journal (Escritos y Blog)
+    type: file
+    path: journal.html
+  - name: about
+    label: About / CV
+    type: file
+    path: about.html
+  - name: now
+    label: Now
+    type: file
+    path: now.html
