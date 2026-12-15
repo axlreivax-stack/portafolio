@@ -1,6 +1,6 @@
 media:
-  input: images
-  output: /images
+  input: assets, img
+  output: /assets, img
 
 content:
   - name: index
