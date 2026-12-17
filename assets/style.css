@@ -5,7 +5,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Geist,Inter,
 a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--text);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
-.mono{font:10px/1.4 "Geist Mono",ui-monospace,monospace;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+.mono{font:12px/1.4 "Geist Mono",ui-monospace,monospace;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
 .display{font-size:96px;letter-spacing:-.04em;line-height:.95;font-weight:500;margin:0}
 .intro{font-size:40px;letter-spacing:-.03em;line-height:1.05;font-weight:500;margin:0}
 .lead{font-size:24px;letter-spacing:-.01em;line-height:1.35;margin:0 0 16px}
@@ -55,3 +55,9 @@ select{font:inherit;color:inherit;background:none;border:0;border-bottom:1px sol
 .pn{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--rule);padding-top:24px;margin-top:48px}.pn a:last-child{text-align:right}.pn a:hover{text-decoration:underline}
 .gallery{align-items:start}.gallery img{aspect-ratio:auto;object-fit:contain}.gallery figure.full{grid-column:1/-1}
 .gallery figure.tall{grid-row:span 2}@media(max-width:809px){.gallery figure.tall{grid-row:auto}}
+header.top .mono,.menubtn{font-size:13px}.hero>div>.mono:first-child{font-size:13px}
+section.band{padding:0;overflow:hidden}.band .track{display:flex;width:max-content;animation:bandscroll 70s linear infinite}
+.band img{display:block;height:240px;width:auto;flex:none}.band:hover .track{animation-play-state:paused}
+@keyframes bandscroll{to{transform:translateX(-50%)}}
+@media(max-width:809px){.band img{height:150px}header.top .mono,.menubtn{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.band{overflow-x:auto}.band .track{animation:none}}
